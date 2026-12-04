@@ -6,7 +6,7 @@ readme = "README.md"
 license = "AGPL-3.0-only"
 requires-python = "==3.14.*"
 dependencies = [
-    "bm25s==0.3.16",
+    "bm25s==0.3.17",
     "marimo==0.25.2",
     "pydantic==2.12.5",
 ]
@@ -36,11 +36,11 @@ constraint-dependencies = [
 
 [dependency-groups]
 dev = [
-    "playwright==1.65.0",
+    "playwright==1.65.3",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "ruff==0.17.4",
-    "ty==0.0.101",
+    "ruff==0.17.6",
+    "ty==1.1.0",
 ]
 index = [
     # transformers treats a loaded marimo as a notebook. It then imports IPython.
