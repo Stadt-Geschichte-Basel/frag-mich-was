@@ -1,5 +1,7 @@
 # Contributing
 
+This project ends on 31 December 2026. After that date, the maintainers do not commit to review contributions.
+
 ## Report a problem
 
 Open an issue. Give the query, the browser, and the result that you expected.
@@ -22,7 +24,7 @@ For a security problem, refer to [`SECURITY.md`](SECURITY.md). Do not open a pub
    uv run ruff check . && uv run ruff format --check .
    uv run ty check
    uv run pytest
-   uv run marimo check app.py --select MW
+   uv run marimo check app.py compare.py --select MW
    ```
 
 5. For browser-facing changes, run the browser tests. Refer to [`README.md`](README.md).
