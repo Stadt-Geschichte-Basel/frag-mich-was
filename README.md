@@ -91,6 +91,7 @@ The local environment must run the same versions. Then the tests and the browser
 - `constraint-dependencies` in `pyproject.toml` pins every other package that the browser and the local environment share. Each pin equals the Pyodide version.
 - `bm25s` is the only runtime package from PyPI. Its pin in the header of `app.py` equals its pin in `pyproject.toml`.
 
+`pymdown-extensions` differs on purpose. The local environment pins 11.0.1, which fixes two security advisories. The browser uses the Pyodide version 10.21.3. The app renders only fixed Markdown.
 `msgspec` differs on purpose. Marimo 0.25.2 needs `msgspec` 0.22 or later in the local environment. The marimo runtime in the browser uses 0.20.0. The app does not use it.
 
 The browser test `test_local_versions_match_the_pyodide_lockfile` compares the pins and the installed packages with the lockfile that the exported site requests. It also compares the Python minor version.

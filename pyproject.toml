@@ -28,7 +28,7 @@ constraint-dependencies = [
     "parso==0.8.6",
     "pydantic-core==2.41.5",
     "pygments==2.20.0",
-    "pymdown-extensions==10.21.3",
+    "pymdown-extensions==11.0.1",
     "pyyaml==6.0.3",
     "typing-extensions==4.15.0",
     "typing-inspection==0.4.2",

@@ -588,6 +588,8 @@ def test_local_versions_match_the_pyodide_lockfile(context: BrowserContext, site
         name, _, version = pin.partition("==")
         if name == "bm25s":  # A PyPI package. The PEP 723 header of app.py pins it.
             continue
+        if name == "pymdown-extensions":  # Security fix. Pyodide still ships an older version.
+            continue
         checked.add(name)
         installed = importlib.metadata.version(name)
         if not (lock.get(name) == version == installed):
