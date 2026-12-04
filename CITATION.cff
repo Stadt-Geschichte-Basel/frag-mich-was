@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, cite it as below."
+type: software
+title: "Frag mich was"
+abstract: >-
+  A static lexical and semantic search page for the research volumes and
+  seven Data Stories of Stadt.Geschichte.Basel. It is a marimo WebAssembly
+  notebook. The search runs in the browser and has no backend. It finds
+  passages. It does not generate answers. The project ends on 31 December 2026.
+  This software has no maintenance or support commitment after that date.
+authors:
+  - family-names: Mähr
+    given-names: Moritz
+    email: moritz.maehr@gmail.com
+    orcid: "https://orcid.org/0000-0002-1367-1618"
+    affiliation: "University of Bern"
+license: AGPL-3.0-only
+url: "https://dokumentation.stadtgeschichtebasel.ch/frag-mich-was/"
+repository-code: "https://github.com/Stadt-Geschichte-Basel/frag-mich-was"
+keywords:
+  - Stadt.Geschichte.Basel
+  - semantic search
+  - lexical search
+  - BM25
+  - marimo
+  - WebAssembly
+  - digital history
+  - Basel

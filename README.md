@@ -13,6 +13,13 @@ Source quotations keep their original spelling.
 GitHub Pages hosts the static marimo WebAssembly application.
 The application has no backend or inference API.
 
+## Status
+
+The Stadt.Geschichte.Basel project ends on 31 December 2026.
+This repository is a final software release. It has no maintenance or support commitment after that date.
+The search needs external services. Their availability can change. Refer to "How it works" for the list.
+Cite the software with `CITATION.cff`.
+
 ## Search
 
 Enter a topic or question. Select **Suchen**.
@@ -111,7 +118,6 @@ The native embedding dependencies stay in the `index` dependency group.
 
 The development machine measured `bm25s` 0.3.16 on the 6,660 passages of the committed index.
 The browser rows run a probe notebook with the committed index in Pyodide. They exclude the wheel download.
-The plan allows three seconds to build the index and 200 milliseconds for one query.
 
 | Environment | Import | Tokenize and index | One query |
 | --- | --- | --- | --- |
@@ -119,8 +125,7 @@ The plan allows three seconds to build the index and 200 milliseconds for one qu
 | Chromium, Pyodide | 0.16 s | 0.37 s | 0.6 ms |
 | Firefox, Pyodide | 0.18 s | 0.44 s | 1.0 ms |
 
-The index build and the queries start no thread. Pyodide recorded no `threading.Thread.start` call in either browser.
-A test checks this natively.
+The index build and the queries start no thread. A test checks this.
 
 ## Compare the search modes
 
@@ -170,12 +175,7 @@ The committed index and vectors gave these results on 2026-11-16:
 | Lexikalisch | 31 of 44 | 34 of 44 |
 | Kombiniert | 38 of 44 | 41 of 44 |
 
-All modes find the 18 targeted queries in the top three.
-For alternative wording, semantic and combined modes each find eight of nine. Lexical search finds four.
-For explanatory questions, semantic and combined search each find eleven of thirteen. Lexical search finds nine.
-For cross-source questions in the top five, combined search completes three of four queries. Semantic search completes two. Lexical search completes one.
-These examples show that combined search can lower a source's rank.
-The Schweizerhalle paraphrase ranks its expected source second semantically and eighth in combined mode.
+All modes find the 18 targeted queries in the top three. Lexical search is weaker on other wording and explanatory questions. Combined search can lower the rank of a source.
 
 Eight established queries keep their regression checks. The public page classifies them by search intent, like every other query.
 The other examples have no retrieval success threshold.
@@ -279,14 +279,7 @@ The permission above covers its inclusion here.
 
 Chapter licences do not apply to the stories.
 
-The index grew from 26.43 MB to 27.88 MB, an increase of 5.5 percent.
-Compression with zlib at level 9 grew from 8.70 MB to 9.08 MB, an increase of 4.4 percent.
-Host compression and network transfer times can differ.
-
-Local JSON reading and validation took a median of 0.132 seconds before and 0.140 seconds after the change.
-These measurements use five native Python runs on the development machine.
-They do not measure browser startup or WebAssembly performance.
-The query model and its download size stay unchanged.
+The index is 27.88 MB before host compression.
 
 ## Gate
 
