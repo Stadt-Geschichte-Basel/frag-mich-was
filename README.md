@@ -2,6 +2,11 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24820124.svg)](https://doi.org/10.5281/zenodo.24820124)
 [![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/frag-mich-was/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/frag-mich-was)
+[![GitHub issues](https://img.shields.io/github/issues/Stadt-Geschichte-Basel/frag-mich-was.svg)](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/issues)
+[![GitHub forks](https://img.shields.io/github/forks/Stadt-Geschichte-Basel/frag-mich-was.svg)](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/network)
+[![GitHub stars](https://img.shields.io/github/stars/Stadt-Geschichte-Basel/frag-mich-was.svg)](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/stargazers)
+[![Code license](https://img.shields.io/github/license/Stadt-Geschichte-Basel/frag-mich-was.svg)](LICENSE)
+[![Pages](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/actions/workflows/pages.yml/badge.svg)](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/actions/workflows/pages.yml)
 
 **A lexical and semantic search engine for the research volumes and seven Data Stories of Stadt.Geschichte.Basel.**
 
