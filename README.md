@@ -1,5 +1,8 @@
 # Frag mich was
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24820124.svg)](https://doi.org/10.5281/zenodo.24820124)
+[![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/frag-mich-was/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/frag-mich-was)
+
 **A lexical and semantic search engine for the research volumes and seven Data Stories of Stadt.Geschichte.Basel.**
 
 Search by word, name, date, topic, or question.
@@ -18,7 +21,7 @@ The application has no backend or inference API.
 The Stadt.Geschichte.Basel project ends on 31 December 2026.
 This repository is a final software release. It has no maintenance or support commitment after that date.
 The search needs external services. Their availability can change. Refer to "How it works" for the list.
-Cite the software with `CITATION.cff`.
+Cite the software with `CITATION.cff`. The Concept DOI is 10.5281/zenodo.24820124. It always resolves to the latest version.
 
 ## Search
 

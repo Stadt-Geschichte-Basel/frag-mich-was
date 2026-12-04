@@ -9,7 +9,7 @@ No tag exists yet. The first release candidate follows the rights review.
 
 ### Added
 
-- Citation metadata in `CITATION.cff`.
+- Citation metadata in `CITATION.cff` with the Concept DOI.
 - This changelog and a status note in the README.
 - Static semantic search with a marimo WebAssembly notebook on GitHub Pages (2026-11-12).
 - Chapter importer, index builder, and pinned multilingual E5 model.
