@@ -9,11 +9,14 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 - A table in the README with the rights of each part.
 
-No tag exists yet. The first release candidate follows the rights review.
+## [1.0.0] - 2026-12-04
+
+Final release. The project ends on 31 December 2026. No support commitment follows.
 
 ### Added
 
-- Citation metadata in `CITATION.cff`.
+- Citation metadata in `CITATION.cff` with the Concept DOI.
+- Zenodo and Software Heritage archiving.
 - This changelog and a status note in the README.
 - Static semantic search with a marimo WebAssembly notebook on GitHub Pages (2026-11-12).
 - Chapter importer, index builder, and pinned multilingual E5 model.
