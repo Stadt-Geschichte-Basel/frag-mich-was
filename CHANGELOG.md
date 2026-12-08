@@ -9,7 +9,7 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 - A table in the README with the rights of each part.
 
-## [1.0.0] - 2026-12-04
+## [1.0.0] - 2026-12-08
 
 Final release. The project ends on 31 December 2026. No support commitment follows.
 
