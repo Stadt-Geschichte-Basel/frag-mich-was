@@ -5,6 +5,10 @@ The project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- A table in the README with the rights of each part.
+
 No tag exists yet. The first release candidate follows the rights review.
 
 ### Added
