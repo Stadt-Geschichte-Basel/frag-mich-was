@@ -358,8 +358,25 @@ Source revision: `8cd8beae6f7e157493cb2ceffba8fe3f187334e1`.
 The source directory is `_extensions/sgb-theme/`.
 The static font weights are Regular 400, Medium 500, and Semibold 600.
 The upstream [content licence](https://github.com/Stadt-Geschichte-Basel/sgb-theme/blob/8cd8beae6f7e157493cb2ceffba8fe3f187334e1/LICENSE-CCBY.md) states CC BY 4.0.
+That licence does not cover the fonts. The upstream README states that Euclid Circular B needs its own licence.
+The font owner is [Swiss Typefaces](https://www.swisstypefaces.com/fonts/euclid/).
 
-The software uses AGPL-3.0-only. Refer to `LICENSE`.
-Book chapter content is © Stadt.Geschichte.Basel / Christoph Merian Verlag,
-under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+## Rights of each part
+
+Each part has its own licence. One licence does not cover the whole repository.
+
+| Part | Files | Rights |
+| --- | --- | --- |
+| Software | `app.py`, `compare.py`, `scripts/`, `tests/`, `sgb.css`, `head*.html` | AGPL-3.0-only. Refer to `LICENSE`. |
+| Book chapters | `content/sgb-*.md` | © Stadt.Geschichte.Basel / Christoph Merian Verlag, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). |
+| Data Stories | `content/data-story-*.md` | No Creative Commons licence. Refer to "Data Story coverage" above. |
+| Passages and embeddings | `public/embeddings.json` | Derived from the chapters and Data Stories. The rights of the sources apply. The AGPL does not apply to the text passages. |
+| Embedding model | Not in this repository | `intfloat/multilingual-e5-small` and its ONNX copy `Xenova/multilingual-e5-small` use the MIT licence. The page loads the model at run time. |
+| Logo and favicon | `public/sgb/favicon.png`, `public/sgb/assets/img/logo.svg` | Stadt.Geschichte.Basel. Upstream states CC BY 4.0. |
+| Fonts | `public/sgb/assets/fonts/` | Euclid Circular B. Commercial font of Swiss Typefaces. Not AGPL. Not CC BY. |
+
+Zenodo receives the complete repository. This includes the fonts and the chapter text.
+Reuse of a part needs the licence of that part.
+The CC BY-NC 4.0 licence of the chapters forbids commercial use.
+
 Book chapters appear in the [publication catalog](https://emono.unibas.ch/stadtgeschichtebasel/catalog).
