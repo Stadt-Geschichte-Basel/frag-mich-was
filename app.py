@@ -1,7 +1,7 @@
 # /// script
 # requires-python = "==3.14.*"
 # dependencies = [
-#     "bm25s==0.3.16",
+#     "bm25s==0.3.17",
 # ]
 # ///
 
