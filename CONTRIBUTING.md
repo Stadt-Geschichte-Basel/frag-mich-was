@@ -1,6 +1,7 @@
 # Contributing
 
 This project ends on 31 December 2026. After that date, the maintainers do not commit to review contributions.
+The maintainers archive the GitHub repository. An archived repository accepts no issue and no pull request. To continue the work, fork the repository.
 
 ## Report a problem
 
