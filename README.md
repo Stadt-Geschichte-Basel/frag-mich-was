@@ -25,6 +25,7 @@ The application has no backend or inference API.
 
 The Stadt.Geschichte.Basel project ends on 31 December 2026.
 This repository is a final software release. It has no maintenance or support commitment after that date.
+The maintainers archive the GitHub repository. An archived repository is read-only. It accepts no issue and no pull request.
 The search needs external services. Their availability can change. Refer to "How it works" for the list.
 Cite the software with `CITATION.cff`. The Concept DOI is 10.5281/zenodo.24820124. It always resolves to the latest version.
 

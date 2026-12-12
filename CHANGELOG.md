@@ -8,6 +8,7 @@ The project uses [Semantic Versioning](https://semver.org/).
 ### Added
 
 - A table in the README with the rights of each part.
+- A note that the maintainers archive the GitHub repository.
 
 ## [1.0.0] - 2026-12-08
 

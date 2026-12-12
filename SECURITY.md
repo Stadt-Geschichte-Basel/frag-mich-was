@@ -9,7 +9,7 @@ Describe the problem, the steps to reproduce it, and the effect.
 
 ## Supported version
 
-The project ends on 31 December 2026. After that date, no one commits to fix a vulnerability. Report it privately. Only the latest commit on `main` can get a fix.
+The project ends on 31 December 2026. After that date, no one commits to fix a vulnerability. The maintainers archive the GitHub repository. After that, the private report form does not work, and no fix follows. Only the latest commit on `main` can get a fix before that.
 
 ## Scope
 
