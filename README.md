@@ -21,7 +21,7 @@ The application has no backend or inference API.
 ## Archive and reuse
 
 This software is a lexical and semantic search for the research volumes and Data Stories of Stadt.Geschichte.Basel.
-The project closes on 31 December 2026. The GitHub repository is then a read-only archive.
+The project closed on 31 December 2026. The GitHub repository is then a read-only archive.
 The final release is v1.0.0. Its Concept DOI is [10.5281/zenodo.24820124](https://doi.org/10.5281/zenodo.24820124). The DOI always resolves to the latest version.
 Later documentation commits on `main` do not change the release.
 
