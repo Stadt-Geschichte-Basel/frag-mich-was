@@ -2,9 +2,6 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24820124.svg)](https://doi.org/10.5281/zenodo.24820124)
 [![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/frag-mich-was/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/frag-mich-was)
-[![GitHub issues](https://img.shields.io/github/issues/Stadt-Geschichte-Basel/frag-mich-was.svg)](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/issues)
-[![GitHub forks](https://img.shields.io/github/forks/Stadt-Geschichte-Basel/frag-mich-was.svg)](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/network)
-[![GitHub stars](https://img.shields.io/github/stars/Stadt-Geschichte-Basel/frag-mich-was.svg)](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/stargazers)
 [![Code license](https://img.shields.io/github/license/Stadt-Geschichte-Basel/frag-mich-was.svg)](LICENSE)
 [![Pages](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/actions/workflows/pages.yml/badge.svg)](https://github.com/Stadt-Geschichte-Basel/frag-mich-was/actions/workflows/pages.yml)
 
@@ -21,13 +18,22 @@ Source quotations keep their original spelling.
 GitHub Pages hosts the static marimo WebAssembly application.
 The application has no backend or inference API.
 
-## Status
+## Archive and reuse
 
-The Stadt.Geschichte.Basel project ends on 31 December 2026.
-This repository is a final software release. It has no maintenance or support commitment after that date.
-The maintainers archive the GitHub repository. An archived repository is read-only. It accepts no issue and no pull request.
-The search needs external services. Their availability can change. Refer to "How it works" for the list.
-Cite the software with `CITATION.cff`. The Concept DOI is 10.5281/zenodo.24820124. It always resolves to the latest version.
+This software is a lexical and semantic search for the research volumes and Data Stories of Stadt.Geschichte.Basel.
+The project closes on 31 December 2026. The GitHub repository is then a read-only archive.
+The final release is v1.0.0. Its Concept DOI is [10.5281/zenodo.24820124](https://doi.org/10.5281/zenodo.24820124). The DOI always resolves to the latest version.
+Later documentation commits on `main` do not change the release.
+
+- Get the software from the GitHub release or the Zenodo DOI. You can fork the repository under the licences in "Rights of each part".
+- Cite the software with `CITATION.cff`.
+- Find the install and usage instructions in "Set up", "Gate", and "Export and local check" below.
+- The search needs external services. Their availability can change. Refer to "How it works" for the list.
+- The rights of the corpus, the Data Stories, and the fonts are limited. Refer to "Rights of each part".
+- Accessibility: refer to the [accessibility statement](https://github.com/Stadt-Geschichte-Basel/.github/blob/main/ACCESSIBILITY.md).
+
+After the closure date, there is no maintenance and no support.
+You can write to info@stadtgeschichtebasel.ch. The address is expected to work until the end of 2031. A response is not guaranteed.
 
 ## Search
 
@@ -335,7 +341,8 @@ They verify story retrieval and the shared Data Stories volume title.
 They also cover 320-pixel reflow, doubled root text size, and increased text spacing.
 The text-size check approximates text-only zoom. It does not reproduce browser zoom exactly.
 Manual screen-reader and browser-zoom checks remain useful before a release.
-This targeted accessibility work is not a full WCAG conformance audit.
+These are automated browser checks of specific interactions. They are not a WCAG conformance audit. CI does not run them, and they need a network connection.
+For accessibility information, refer to the [accessibility statement](https://github.com/Stadt-Geschichte-Basel/.github/blob/main/ACCESSIBILITY.md).
 Loading uses live status text instead of animated spinners.
 
 ## Deployment
